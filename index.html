@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Новогодняя открытка</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Новогоднее настроение</h1>
+        <p>Подготовка к самому волшебному празднику!</p>
+        <nav>
+            <a href="#" class="nav-link nav-postcard">Открытка</a>
+            <a href="#" class="nav-link nav-gifts">Мои подарки</a>
+            <a href="#" class="nav-link nav-wishes">Предсказания</a>
+        </nav>
+        <button class="night-button target-night-toggle" onclick="toggleNightMode()">Включить гирлянды</button>
+    </header>
+
+    <main>
+        <section class="postcard-layout target-postcard">
+            <div class="postcard-settings">
+                <p class="small-title">СОЗДАЙ СВОЁ ПОЗДРАВЛЕНИЕ</p>
+                <h2>Настройки открытки</h2>
+                <label>Тема оформления</label>
+                <select class="target-postcard-theme" onchange="changePostcardTheme(this.value)">
+                    <option value="classic">Классика</option>
+                    <option value="winter">Зимняя сказка</option>
+                    <option value="gold">Золото</option>
+                </select>
+                <label>Текст поздравления</label>
+                <textarea class="target-postcard-message" rows="5" maxlength="200">Пусть новый год принесёт счастье, здоровье, любовь и исполнение желаний!</textarea>
+                <button type="button" onclick="updatePostcard()">Обновить открытку</button>
+                <button type="button" class="sign-button" onclick="signPostcard()">Подписать открытку</button>
+            </div>
+            <div class="postcard-result">
+                <h2>Ваша открытка</h2>
+                <article class="postcard classic-theme target-postcard-preview">
+                    <p class="preview-kicker">САМЫЙ ВОЛШЕБНЫЙ ПРАЗДНИК</p>
+                    <h2 class="target-preview-title">С Новым 2027 годом!</h2>
+                    <p class="postcard-message target-preview-message">Пусть новый год принесёт счастье, здоровье, любовь и исполнение желаний!</p>
+                    <p class="preview-signature">С любовью, с Новым годом!</p>
+                </article>
+            </div>
+        </section>
+
+        <section class="target-gifts gift-section">
+            <h2>Мой список подарков</h2>
+            <p>Все подарки, которые хочется найти под ёлкой!</p>
+            <div class="statistics">
+                <div><h3 class="target-total-count">0</h3><p>Всего подарков</p></div>
+                <div><h3 class="target-bought-count">0</h3><p>Уже куплено</p></div>
+                <div><h3 class="target-total-price">0 BYN</h3><p>Стоимость купленных подарков</p></div>
+            </div>
+            <p class="budget-message target-budget-message">Бюджет: 300 BYN</p>
+            <h3 class="progress-title">Готовность к Новому году: 0%</h3>
+            <div class="progress"><div class="progress-fill"></div></div>
+            <div class="filter-controls">
+                <button onclick="showAll()">Показать все</button>
+                <button onclick="showOnlyUnbought()">Только некупленные</button>
+            </div>
+            <div class="gifts-grid"></div>
+        </section>
+
+        <section class="wishes target-wishes">
+            <h2>Предсказания на 2027 год</h2>
+            <p>Нажми на кнопку и узнай, что тебя ждёт!</p>
+            <div class="prediction">
+                <h3>Твоё предсказание:</h3>
+                <p class="prediction-text">Здесь появится твоё новогоднее предсказание!</p>
+            </div>
+            <button onclick="showPrediction()">Получить предсказание</button>
+        </section>
+
+        <section class="santa-section target-santa">
+            <h2>Тайный Санта</h2>
+            <p>Введи имена участников через запятую, и сайт распределит, кто кому дарит подарок.</p>
+            <textarea class="target-santa-names" rows="3" placeholder="Например: Аня, Максим, Дима, Катя"></textarea>
+            <button onclick="drawSecretSanta()">Провести жеребьёвку</button>
+            <div class="target-santa-result santa-result"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Новогодняя открытка © 2026–2027</p>
+        <p>Создано с любовью</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>

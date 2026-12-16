@@ -1,0 +1,1532 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f3f0e8;
+    color: #263d30;
+}
+
+header {
+    background-color: #174b35;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+header h1 {
+    font-size: 32px;
+}
+
+nav {
+    margin-top: 25px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+}
+
+nav a:hover {
+    color: #ffd166;
+}
+
+.postcard {
+    background-color: #e2eee1;
+    text-align: center;
+    margin: 40px auto;
+    padding: 40px 20px;
+    max-width: 800px;
+    border-radius: 15px;
+    border: 2px solid #c5d8c5;
+}
+
+.small-title {
+    color: #a52a2a;
+    letter-spacing: 3px;
+    font-size: 12px;
+}
+
+.postcard h2 {
+    color: #a52a2a;
+    font-size: 38px;
+}
+
+.tree {
+    margin: 20px auto;
+}
+
+.tree img {
+    display: block;
+    width: 150px;
+    height: 170px;
+    object-fit: contain;
+    margin: 0 auto;
+}
+
+.postcard p {
+    line-height: 1.8;
+    font-size: 17px;
+}
+
+.postcard h3 {
+    color: #174b35;
+}
+
+button {
+    background-color: #a52a2a;
+    color: white;
+    border: none;
+    padding: 13px 25px;
+    border-radius: 8px;
+    font-size: 15px;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: #174b35;
+}
+
+.target-gifts {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.target-gifts > h2 {
+    font-size: 32px;
+    color: #174b35;
+}
+
+.statistics {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin: 30px;
+}
+
+.statistics div {
+    background-color: white;
+    padding: 15px 25px;
+    border-radius: 10px;
+    width: 150px;
+    box-shadow: 0 3px 8px #00000015;
+}
+
+.statistics h3 {
+    color: #a52a2a;
+    font-size: 23px;
+}
+
+.statistics p {
+    font-size: 13px;
+}
+
+.progress-title {
+    margin-top: 35px;
+}
+
+.progress {
+    background-color: #d3d3d3;
+    width: 70%;
+    height: 18px;
+    border-radius: 20px;
+    margin: 15px auto 35px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    background-color: #27844c;
+    width: 0%;
+    height: 100%;
+    border-radius: 20px;
+    transition: width 0.4s;
+}
+
+.gifts-grid {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.gift-card {
+    background-color: white;
+    width: 210px;
+    min-height: 280px;
+    padding: 20px;
+    border-radius: 12px;
+    box-shadow: 0 3px 10px #00000015;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    transition: 0.3s;
+}
+
+.gift-card:hover {
+    transform: translateY(-5px);
+}
+
+.gift-img {
+    background-color: #f7f2e9;
+    width: 100%;
+    height: 150px;
+    padding: 0;
+    border-radius: 10px;
+    box-sizing: border-box;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.gift-img img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+    border-radius: 8px;
+}
+
+.gift-card h3 {
+    color: #174b35;
+    min-height: 40px;
+}
+
+.price {
+    color: #a52a2a;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.badge {
+    background-color: #eee9dd;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+    margin-top: auto;
+}
+
+.bought {
+    border: 2px solid #27844c;
+}
+
+.bought .badge {
+    background-color: #d8f0dc;
+    color: #27844c;
+}
+
+.wishes {
+    background-color: #174b35;
+    color: white;
+    text-align: center;
+    padding: 60px 20px;
+    margin-top: 50px;
+}
+
+.wishes h2 {
+    color: #ffd166;
+    font-size: 30px;
+}
+
+.prediction {
+    background-color: white;
+    color: #263d30;
+    max-width: 500px;
+    margin: 30px auto;
+    padding: 25px;
+    border-radius: 12px;
+    border: 2px solid #ffd166;
+}
+
+.prediction h3 {
+    color: #a52a2a;
+}
+
+.prediction p {
+    line-height: 1.7;
+}
+
+footer {
+    background-color: #102f22;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 13px;
+}
+
+.night-mode {
+    background-color: #101b35;
+    color: white;
+}
+
+.night-mode header,
+.night-mode footer {
+    background-color: #091329;
+}
+
+.night-mode .postcard {
+    background-color: #1d3150;
+    color: white;
+}
+
+.night-mode .postcard h2,
+.night-mode .postcard h3 {
+    color: #ffd166;
+}
+
+.night-mode .target-gifts {
+    background-color: #101b35;
+    color: white;
+}
+
+.night-mode .target-gifts > h2 {
+    color: #ffd166;
+}
+
+.night-mode .gift-card {
+    background-color: #243653;
+    color: white;
+}
+
+.night-mode .gift-card h3 {
+    color: #ffd166;
+}
+
+.night-mode .gift-img {
+    background-color: #344967;
+}
+
+.night-mode .statistics div {
+    background-color: #243653;
+    color: white;
+}
+
+.night-mode .statistics h3 {
+    color: #ffd166;
+}
+
+.night-mode .wishes {
+    background-color: #091329;
+}
+
+.night-mode .prediction {
+    background-color: #243653;
+    color: white;
+}
+
+.night-mode .prediction h3 {
+    color: #ffd166;
+}
+
+.night-button {
+    background-color: #b58b32;
+}
+
+.night-button:hover {
+    background-color: #d3a83d;
+}
+
+@media (max-width: 600px) {
+    header h1 {
+        font-size: 24px;
+    }
+
+    nav a {
+        margin: 5px;
+        font-size: 13px;
+    }
+
+    .postcard h2 {
+        font-size: 28px;
+    }
+
+    .statistics {
+        gap: 10px;
+    }
+
+    .gift-card {
+        width: 75%;
+    }
+
+    .progress {
+        width: 90%;
+    }
+}
+
+body {
+    background: #080808;
+    color: #eeeeee;
+}
+
+header {
+    background: #000000;
+    border-bottom: 1px solid #333333;
+}
+
+.postcard {
+    background: #151515;
+    color: #eeeeee;
+    border: 1px solid #383838;
+    box-shadow: 0 8px 30px #00000080;
+}
+
+.postcard h2, .postcard h3 {
+    color: #f0c75e;
+}
+
+.target-gifts {
+    background: #080808;
+    color: #eeeeee;
+}
+
+.target-gifts > h2 {
+    color: #f0c75e;
+}
+
+.statistics div, .gift-card {
+    background: #171717;
+    color: #eeeeee;
+    border: 1px solid #333333;
+}
+
+.statistics h3, .gift-card h3 {
+    color: #f0c75e;
+}
+
+.gift-img {
+    background: #242424;
+}
+
+.badge {
+    background: #303030;
+    color: #eeeeee;
+}
+
+.bought .badge {
+    background: #164b2d;
+    color: #a7efba;
+}
+
+.wishes {
+    background: #111111;
+    border-top: 1px solid #333333;
+    border-bottom: 1px solid #333333;
+}
+
+.prediction {
+    background: #1b1b1b;
+    color: #eeeeee;
+}
+
+.prediction h3 {
+    color: #f0c75e;
+}
+
+footer {
+    background: #000000;
+    border-top: 1px solid #333333;
+}
+
+button, select, textarea {
+    font-family: inherit;
+}
+
+button {
+    background: #a52a2a;
+    color: #ffffff;
+    transition: background .2s, transform .2s;
+}
+
+button:hover {
+    background: #c13a3a;
+    transform: translateY(-1px);
+}
+
+.night-button {
+    background: #b58b32;
+    color: #111111;
+}
+
+.night-mode {
+    background: #020617;
+    color: #ffffff;
+}
+
+.night-mode .postcard,
+.night-mode .gift-card,
+.night-mode .statistics div,
+.night-mode .prediction {
+    background: #101b35;
+    color: #ffffff;
+}
+
+.night-mode .gift-card h3,
+.night-mode .statistics h3,
+.night-mode .postcard h2,
+.night-mode .postcard h3 {
+    color: #ffd166;
+}
+
+.theme-controls, .filter-controls {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px auto;
+}
+
+.theme-controls select {
+    background: #222222;
+    color: #ffffff;
+    border: 1px solid #666666;
+    border-radius: 7px;
+    padding: 10px 14px;
+}
+
+.classic-theme {
+    border-color: #8d2929;
+}
+
+.winter-theme {
+    background: #10243a;
+    border-color: #77c8ed;
+}
+
+.winter-theme h2, .winter-theme h3 {
+    color: #9cddff;
+}
+
+.gold-theme {
+    background: #2a2110;
+    border-color: #c59b39;
+}
+
+.gold-theme h2, .gold-theme h3 {
+    color: #ffd76a;
+}
+
+.progress {
+    background: #333333;
+}
+
+.progress-fill {
+    background: linear-gradient(90deg, #27844c, #9bdc70);
+}
+
+.budget-message {
+    display: inline-block;
+    padding: 10px 18px;
+    border-radius: 8px;
+    background: #172d20;
+    color: #a7efba;
+}
+
+.budget-message.over-budget {
+    background: #541919;
+    color: #ffb3b3;
+    border: 1px solid #d34b4b;
+}
+
+.prediction-text {
+    opacity: .65;
+    transition: opacity .4s, transform .4s;
+}
+
+.prediction-text.visible {
+    opacity: 1;
+    transform: scale(1.03);
+}
+
+.santa-section {
+    max-width: 760px;
+    margin: 45px auto;
+    padding: 35px 20px;
+    text-align: center;
+    background: #151515;
+    border: 1px solid #383838;
+    border-radius: 14px;
+}
+
+.santa-section h2 {
+    color: #f0c75e;
+}
+
+.santa-section textarea {
+    display: block;
+    box-sizing: border-box;
+    width: min(100%, 520px);
+    margin: 20px auto;
+    padding: 12px;
+    color: #ffffff;
+    background: #242424;
+    border: 1px solid #555555;
+    border-radius: 8px;
+    resize: vertical;
+}
+
+.santa-result {
+    max-width: 520px;
+    margin: 20px auto 0;
+    text-align: left;
+    line-height: 1.8;
+}
+
+.santa-result li {
+    margin: 8px 0;
+}
+
+.empty-message {
+    width: 100%;
+    color: #bbbbbb;
+}
+
+@media (max-width: 600px) {
+    .santa-section {
+        margin: 25px 12px;
+    }
+
+    .theme-controls {
+        flex-direction: column;
+    }
+
+    .filter-controls button {
+        margin: 5px;
+    }
+}
+
+header {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+    min-height: 330px;
+    box-sizing: border-box;
+    padding: 58px 24px 42px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    background:
+        linear-gradient(110deg, rgba(5, 20, 17, 0.94) 5%, rgba(10, 48, 36, 0.82) 52%, rgba(10, 28, 24, 0.48) 100%),
+        url("images/holiday-set.jpg") center 48% / cover no-repeat;
+    border-bottom: 4px solid #d5aa55;
+    box-shadow: 0 8px 28px rgba(0, 0, 0, 0.28);
+}
+
+header::before,
+header::after {
+    position: absolute;
+    z-index: -1;
+    color: rgba(255, 255, 255, 0.72);
+    pointer-events: none;
+    content: "✦";
+    text-shadow: 0 0 16px rgba(255, 255, 255, 0.8);
+    animation: header-sparkle 3.5s ease-in-out infinite;
+}
+
+header::before {
+    top: 28px;
+    left: 12%;
+    font-size: 30px;
+}
+
+header::after {
+    right: 13%;
+    bottom: 76px;
+    font-size: 22px;
+    animation-delay: 1.4s;
+}
+
+header h1 {
+    margin: 0;
+    color: #fff8e8;
+    font-size: clamp(34px, 5vw, 58px);
+    line-height: 1.12;
+    letter-spacing: 1px;
+    text-shadow: 0 4px 18px rgba(0, 0, 0, 0.65);
+    animation: header-title-in 0.8s ease-out both;
+}
+
+header > p {
+    margin: 4px 0 12px;
+    padding: 9px 18px;
+    color: #fff8e8;
+    font-size: 16px;
+    letter-spacing: 0.4px;
+    background: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    border-radius: 30px;
+    backdrop-filter: blur(7px);
+}
+
+header nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 8px 0 0;
+}
+
+header nav a {
+    margin: 0;
+    padding: 10px 18px;
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    background: rgba(7, 25, 20, 0.48);
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    border-radius: 24px;
+    transition: background 0.25s ease, transform 0.25s ease, border-color 0.25s ease;
+}
+
+header nav a:hover {
+    color: #1c3025;
+    background: #f3cf83;
+    border-color: #f3cf83;
+    transform: translateY(-3px);
+}
+
+header .night-button {
+    margin-top: 8px;
+    padding: 11px 22px;
+    color: #203326;
+    font-weight: 700;
+    background: linear-gradient(135deg, #ffe6a6, #d6a94f);
+    border: 1px solid rgba(255, 255, 255, 0.55);
+    border-radius: 25px;
+    box-shadow: 0 5px 16px rgba(0, 0, 0, 0.25);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+header .night-button:hover {
+    color: #203326;
+    background: linear-gradient(135deg, #fff0c7, #e6bd68);
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.32);
+}
+
+@keyframes header-sparkle {
+    0%, 100% { opacity: 0.45; transform: scale(0.85) rotate(0deg); }
+    50% { opacity: 1; transform: scale(1.2) rotate(25deg); }
+}
+
+@keyframes header-title-in {
+    from { opacity: 0; transform: translateY(14px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media (max-width: 600px) {
+    header {
+        min-height: 360px;
+        padding: 42px 16px 32px;
+        background-position: 58% center;
+    }
+
+    header > p {
+        max-width: 290px;
+        text-align: center;
+        line-height: 1.5;
+    }
+
+    header nav {
+        gap: 8px;
+    }
+
+    header nav a {
+        padding: 9px 13px;
+        font-size: 14px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    header h1,
+    header::before,
+    header::after {
+        animation: none;
+    }
+}
+
+:root {
+    --holiday-red: #b83245;
+    --holiday-green: #176b52;
+    --holiday-green-light: #238363;
+    --holiday-gold: #f2c66d;
+    --holiday-cream: #fff8e9;
+    --holiday-pink: #ffe2e5;
+}
+
+body {
+    color: #263b32;
+    background:
+        radial-gradient(circle at 8% 8%, rgba(255, 255, 255, 0.9), transparent 25%),
+        linear-gradient(145deg, #e4f6ed 0%, #fff1e2 48%, #fbe2e7 100%);
+}
+
+section,
+main > section,
+.gift-section,
+.stats,
+.postcard-section,
+.prediction-section,
+.santa-section {
+    color: #294238;
+    background: rgba(255, 252, 243, 0.94);
+    border: 1px solid rgba(184, 50, 69, 0.13);
+    box-shadow: 0 8px 24px rgba(35, 91, 68, 0.10);
+}
+
+.gift-card,
+.gift-item,
+.card {
+    color: #294238;
+    background: linear-gradient(145deg, #ffffff, #fff4e8);
+    border: 1px solid #e8d7bd;
+    box-shadow: 0 5px 16px rgba(74, 105, 78, 0.12);
+}
+
+.gift-card h3,
+.gift-item h3,
+.card h3 {
+    color: #a52e43;
+}
+
+button,
+input[type="button"],
+input[type="submit"] {
+    color: #fffdf6;
+    background: linear-gradient(135deg, #c33b50, #a9253d);
+    border: 1px solid #a9253d;
+    box-shadow: 0 4px 12px rgba(169, 37, 61, 0.18);
+}
+
+button:hover,
+input[type="button"]:hover,
+input[type="submit"]:hover {
+    background: linear-gradient(135deg, #176b52, #238363);
+    border-color: #176b52;
+}
+
+input,
+select,
+textarea {
+    color: #294238;
+    background: #fffdf8;
+    border: 1px solid #c9d9cc;
+}
+
+a {
+    color: #a52e43;
+}
+
+a:hover {
+    color: #176b52;
+}
+
+progress,
+.progress-bar {
+    accent-color: #238363;
+}
+
+.progress-container,
+.progress-track {
+    background: #e5eee4;
+}
+
+.progress-fill,
+.progress-bar-fill {
+    background: linear-gradient(90deg, #238363, #e6b957);
+}
+
+.target-budget-message {
+    color: #176b52;
+    background: #e5f5e9;
+    border: 1px solid #a8d7b4;
+    border-radius: 12px;
+    padding: 12px 16px;
+}
+
+.target-budget-message.over-budget {
+    color: #9f263c;
+    background: #ffe4e7;
+    border-color: #e9a6b0;
+}
+
+body.night-mode,
+body.dark-mode {
+    color: #f9f1df;
+    background: linear-gradient(145deg, #173b35, #244d43 55%, #563342);
+}
+
+body.night-mode section,
+body.night-mode main > section,
+body.night-mode .gift-card,
+body.night-mode .gift-item,
+body.night-mode .card,
+body.dark-mode section,
+body.dark-mode main > section,
+body.dark-mode .gift-card,
+body.dark-mode .gift-item,
+body.dark-mode .card {
+    color: #fff5e4;
+    background: linear-gradient(145deg, #285447, #3b5e50);
+    border-color: rgba(242, 198, 109, 0.25);
+}
+
+body.night-mode h2,
+body.night-mode h3,
+body.dark-mode h2,
+body.dark-mode h3 {
+    color: #ffdf9a;
+}
+
+body.night-mode input,
+body.night-mode select,
+body.night-mode textarea,
+body.dark-mode input,
+body.dark-mode select,
+body.dark-mode textarea {
+    color: #fff5e4;
+    background: #23483e;
+    border-color: #648878;
+}
+
+body {
+    background: linear-gradient(135deg, #e8f5ec 0%, #fff5e8 52%, #fbe8e9 100%);
+    color: #294238;
+}
+
+main {
+    background: transparent;
+}
+
+.postcard {
+    background: linear-gradient(135deg, #fffaf0, #e6f4e9);
+    color: #294238;
+    border: 2px solid #d6b66e;
+    box-shadow: 0 10px 28px rgba(35, 91, 68, 0.14);
+}
+
+.target-gifts {
+    background: linear-gradient(135deg, #e1f1e6 0%, #fff1e2 55%, #f9e3e7 100%);
+    color: #294238;
+    border-top: 1px solid #d7e8d9;
+    border-bottom: 1px solid #ead4c7;
+}
+
+.target-gifts > h2 {
+    color: #176b52;
+}
+
+.target-gifts > p {
+    color: #52695d;
+}
+
+.target-gifts .statistics div {
+    background: #fffdf7;
+    color: #294238;
+    border: 1px solid #ead9bd;
+    box-shadow: 0 5px 16px rgba(74, 105, 78, 0.12);
+}
+
+.target-gifts .statistics h3 {
+    color: #b83245;
+}
+
+.target-gifts .progress {
+    background: #d7e5d9;
+}
+
+.target-gifts .progress-fill {
+    background: linear-gradient(90deg, #238363, #e6b957);
+}
+
+.target-gifts .gift-card {
+    background: linear-gradient(160deg, #fffefa, #fff1e5);
+    color: #294238;
+    border: 1px solid #e8d7bd;
+    box-shadow: 0 6px 18px rgba(74, 105, 78, 0.13);
+}
+
+.target-gifts .gift-card h3 {
+    color: #a52e43;
+}
+
+.target-gifts .gift-img {
+    background: #f3eadc;
+}
+
+.target-gifts .badge {
+    background: #e6f2e7;
+    color: #176b52;
+}
+
+.target-gifts .gift-card.bought {
+    border: 2px solid #238363;
+}
+
+.target-gifts .gift-card.bought .badge {
+    background: #d8f0dc;
+    color: #176b52;
+}
+
+.wishes {
+    background: linear-gradient(135deg, #176b52, #258064);
+    color: #fffaf0;
+    border-top: 4px solid #e6bd68;
+    border-bottom: 4px solid #e6bd68;
+}
+
+.wishes h2 {
+    color: #ffe3a0;
+}
+
+.santa-section {
+    background: linear-gradient(135deg, #fffaf0, #e6f3e8);
+    color: #294238;
+    border: 1px solid #d8c99f;
+    box-shadow: 0 8px 24px rgba(35, 91, 68, 0.10);
+}
+
+.santa-section h2 {
+    color: #176b52;
+}
+
+.santa-section textarea {
+    color: #294238;
+    background: #fffdf8;
+    border: 1px solid #c9d9cc;
+}
+
+footer {
+    background: #174b3a;
+    color: #fff8e9;
+    border-top: 4px solid #d6b66e;
+}
+
+body.night-mode {
+    background: linear-gradient(135deg, #173b35, #244d43 55%, #563342);
+    color: #fff5e4;
+}
+
+body.night-mode .postcard,
+body.night-mode .target-gifts,
+body.night-mode .santa-section {
+    background: linear-gradient(145deg, #285447, #3b5e50);
+    color: #fff5e4;
+    border-color: rgba(242, 198, 109, 0.35);
+}
+
+body.night-mode .target-gifts > h2,
+body.night-mode .santa-section h2,
+body.night-mode .postcard h2,
+body.night-mode .postcard h3 {
+    color: #ffdf9a;
+}
+
+body.night-mode .target-gifts .statistics div,
+body.night-mode .target-gifts .gift-card {
+    background: #315b4d;
+    color: #fff5e4;
+    border-color: rgba(242, 198, 109, 0.25);
+}
+
+body.night-mode .target-gifts .gift-card h3,
+body.night-mode .target-gifts .statistics h3 {
+    color: #ffdf9a;
+}
+
+body.night-mode .target-gifts .gift-img {
+    background: #24483e;
+}
+
+body.night-mode .santa-section textarea {
+    color: #fff5e4;
+    background: #23483e;
+    border-color: #648878;
+}
+
+body.night-mode footer {
+    background: #102f29;
+}
+
+header {
+    min-height: 440px;
+    padding: 78px 28px 62px;
+    gap: 18px;
+    background-position: center 48%;
+}
+
+header h1 {
+    font-size: clamp(46px, 5.8vw, 72px);
+    letter-spacing: 1.5px;
+    margin-bottom: 4px;
+}
+
+header > p {
+    margin: 4px 0 16px;
+    padding: 12px 24px;
+    font-size: 19px;
+}
+
+header nav {
+    gap: 14px;
+    margin-top: 12px;
+}
+
+header nav a {
+    padding: 13px 23px;
+    font-size: 17px;
+}
+
+header .night-button {
+    margin-top: 10px;
+    padding: 14px 28px;
+    font-size: 16px;
+}
+
+header::before {
+    top: 42px;
+    left: 12%;
+    font-size: 38px;
+}
+
+header::after {
+    right: 12%;
+    bottom: 92px;
+    font-size: 30px;
+}
+
+@media (max-width: 600px) {
+    header {
+        min-height: 420px;
+        padding: 64px 16px 48px;
+        gap: 14px;
+    }
+
+    header h1 {
+        font-size: clamp(36px, 9vw, 48px);
+    }
+
+    header > p {
+        font-size: 16px;
+        padding: 10px 16px;
+    }
+
+    header nav a {
+        padding: 10px 15px;
+        font-size: 14px;
+    }
+
+    header .night-button {
+        padding: 12px 22px;
+        font-size: 15px;
+    }
+}
+
+header {
+    min-height: 560px;
+    padding: 88px 32px 72px;
+    gap: 22px;
+    background-color: #174b3a;
+    background-image:
+        linear-gradient(110deg, rgba(5, 28, 21, 0.62), rgba(10, 48, 36, 0.38)),
+        url("images/holiday-set.jpg");
+    background-position: center, center;
+    background-size: 100% 100%, auto 100%;
+    background-repeat: no-repeat;
+}
+
+header h1 {
+    font-size: clamp(52px, 6vw, 78px);
+    max-width: 100%;
+}
+
+header > p {
+    font-size: 20px;
+    padding: 13px 26px;
+}
+
+header nav a {
+    padding: 14px 25px;
+    font-size: 18px;
+}
+
+.target-postcard-image {
+    display: block;
+    width: min(220px, 80%);
+    height: 230px;
+    margin: 18px auto;
+    padding: 8px;
+    object-fit: contain;
+    object-position: center;
+    background: transparent;
+    border-radius: 12px;
+}
+
+@media (max-width: 600px) {
+    header {
+        min-height: 500px;
+        padding: 70px 16px 52px;
+        background-size: 100% 100%, auto 100%;
+        background-position: center, center;
+    }
+
+    header h1 {
+        font-size: clamp(38px, 9vw, 52px);
+    }
+
+    header > p {
+        font-size: 16px;
+        max-width: 90%;
+        text-align: center;
+    }
+
+    header nav a {
+        padding: 11px 15px;
+        font-size: 14px;
+    }
+
+    .target-postcard-image {
+        width: min(190px, 75%);
+        height: 205px;
+    }
+}
+
+header {
+    background-image:
+        radial-gradient(circle at 18% 22%, rgba(255, 255, 255, 0.18) 0 2px, transparent 3px),
+        radial-gradient(circle at 82% 68%, rgba(255, 255, 255, 0.14) 0 2px, transparent 3px),
+        linear-gradient(125deg, #123f32 0%, #176b52 48%, #9b3448 100%);
+    background-size: 90px 90px, 120px 120px, cover;
+    background-repeat: repeat, repeat, no-repeat;
+    background-position: center;
+}
+
+.postcard.classic-theme {
+    background: linear-gradient(135deg, #fffaf0 0%, #e7f4e9 100%);
+    border: 2px solid #d6b66e;
+    color: #294238;
+}
+
+.postcard.classic-theme h2 {
+    color: #c33b50;
+}
+
+.postcard.winter-theme {
+    background:
+        radial-gradient(circle at 12% 18%, rgba(255,255,255,.75) 0 2px, transparent 3px),
+        radial-gradient(circle at 85% 72%, rgba(255,255,255,.65) 0 2px, transparent 3px),
+        linear-gradient(135deg, #dff3fb 0%, #c4e3f0 48%, #edf8fb 100%);
+    background-size: 55px 55px, 75px 75px, cover;
+    border: 2px solid #78b9d5;
+    color: #24495c;
+}
+
+.postcard.winter-theme .small-title,
+.postcard.winter-theme h2 {
+    color: #236b91;
+}
+
+.postcard.winter-theme h3 {
+    color: #286d87;
+}
+
+.postcard.gold-theme {
+    background:
+        radial-gradient(circle at 15% 20%, rgba(255, 222, 143, .38), transparent 28%),
+        linear-gradient(135deg, #fff0c7 0%, #f5d98d 48%, #fff7df 100%);
+    border: 2px solid #bd8a2e;
+    color: #594016;
+}
+
+.postcard.gold-theme .small-title,
+.postcard.gold-theme h2,
+.postcard.gold-theme h3 {
+    color: #95651c;
+}
+
+.postcard .tree img,
+.target-postcard-image {
+    object-fit: contain;
+    object-position: center;
+}
+
+.theme-controls select {
+    color: #294238;
+    background: #fffdf7;
+    border: 1px solid #c9b77f;
+}
+
+body.night-mode {
+    background: linear-gradient(135deg, #101d24 0%, #172b32 52%, #2b202b 100%);
+    color: #f3eee4;
+}
+
+body.night-mode header {
+    background-color: #10251f;
+}
+
+body.night-mode main {
+    background: transparent;
+}
+
+body.night-mode .postcard,
+body.night-mode .postcard.classic-theme,
+body.night-mode .postcard.winter-theme,
+body.night-mode .postcard.gold-theme {
+    background: linear-gradient(145deg, #1d3035 0%, #263b3b 55%, #3b2b35 100%);
+    color: #eee8dc;
+    border: 2px solid #806b43;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, .35);
+}
+
+body.night-mode .postcard .small-title {
+    color: #d7b978;
+}
+
+body.night-mode .postcard h2,
+body.night-mode .postcard h3 {
+    color: #f0cc7a;
+}
+
+body.night-mode .postcard .postcard-message {
+    color: #eee8dc;
+}
+
+body.night-mode .postcard .theme-controls label {
+    color: #f3eee4;
+}
+
+body.night-mode .theme-controls select {
+    color: #f5eee2;
+    background: #263a3e;
+    border: 1px solid #806b43;
+}
+
+body.night-mode .target-gifts {
+    background: linear-gradient(145deg, #172b2c, #243632 58%, #352a32);
+    color: #f3eee4;
+}
+
+body.night-mode .target-gifts > h2,
+body.night-mode .target-gifts .progress-title {
+    color: #f0cc7a;
+}
+
+body.night-mode .target-gifts > p {
+    color: #e2daca;
+}
+
+body.night-mode .target-gifts .statistics div,
+body.night-mode .target-gifts .gift-card {
+    background: linear-gradient(145deg, #263b3b, #30433e);
+    color: #f3eee4;
+    border: 1px solid #52675b;
+}
+
+body.night-mode .target-gifts .statistics h3,
+body.night-mode .target-gifts .gift-card h3 {
+    color: #f0cc7a;
+}
+
+body.night-mode .target-gifts .gift-img {
+    background: #1d3035;
+}
+
+body.night-mode .target-budget-message {
+    color: #ccebd2;
+    background: #1d4638;
+    border-color: #39765a;
+}
+
+body.night-mode .target-budget-message.over-budget {
+    color: #ffd5d8;
+    background: #542b35;
+    border-color: #9c4a58;
+}
+
+body.night-mode .wishes {
+    background: linear-gradient(135deg, #183d35, #253c37);
+    color: #f3eee4;
+    border-color: #806b43;
+}
+
+body.night-mode .wishes h2,
+body.night-mode .wishes h3 {
+    color: #f0cc7a;
+}
+
+body.night-mode .prediction {
+    background: #263b3b;
+    color: #f3eee4;
+    border: 1px solid #52675b;
+}
+
+body.night-mode .santa-section {
+    background: linear-gradient(145deg, #1d3035, #2b3534);
+    color: #f3eee4;
+    border-color: #806b43;
+}
+
+body.night-mode .santa-section h2 {
+    color: #f0cc7a;
+}
+
+body.night-mode input,
+body.night-mode textarea,
+body.night-mode select {
+    color: #f3eee4;
+    background: #1b2c31;
+    border-color: #61766a;
+}
+
+body.night-mode footer {
+    background: #101d24;
+    color: #eee8dc;
+}
+
+header {
+    position: relative;
+    isolation: isolate;
+    min-height: 390px;
+    padding: 70px 24px 48px;
+    background:
+        linear-gradient(90deg, rgba(5, 35, 25, .78), rgba(5, 35, 25, .35)),
+        url("images/holiday-set.jpg") center 48% / cover no-repeat;
+    border-bottom: 4px solid #d6b66e;
+}
+.postcard-layout {
+    display: grid;
+    grid-template-columns: minmax(280px, .85fr) minmax(400px, 1.15fr);
+    gap: 34px;
+    max-width: 1180px;
+    margin: 38px auto;
+    padding: 30px;
+    background: linear-gradient(135deg, #fffaf0, #f3eadb);
+    border: 2px solid #d6b66e;
+    border-radius: 22px;
+    box-shadow: 0 12px 32px rgba(50, 67, 45, .14);
+}
+.postcard-settings {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 12px 24px 12px 10px;
+    border-right: 1px solid #e5c98d;
+}
+.postcard-settings h2, .postcard-result > h2 {
+    margin: 0 0 10px;
+    color: #69321f;
+    font-size: 25px;
+}
+.postcard-settings .small-title {
+    margin: 0;
+    color: #a52e43;
+    font-weight: 700;
+}
+.postcard-settings label {
+    margin-top: 6px;
+    color: #543b2b;
+    font-weight: 700;
+}
+.postcard-settings select, .postcard-settings textarea {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 13px 14px;
+    border: 1px solid #e3cda5;
+    border-radius: 12px;
+    background: #fffdf8;
+    color: #3d3328;
+    font: inherit;
+}
+.postcard-settings textarea { resize: vertical; min-height: 125px; line-height: 1.6; }
+.postcard-settings button { align-self: flex-start; margin-top: 4px; }
+.postcard-settings .sign-button { background: #176b52; border-color: #176b52; }
+.postcard-result { min-width: 0; }
+.postcard-preview, .target-postcard-preview {
+    position: relative;
+    display: flex;
+    min-height: 390px;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 14px;
+    overflow: hidden;
+    margin: 0;
+    padding: 34px;
+    text-align: center;
+    color: #fff;
+    border: 0;
+    border-radius: 18px;
+    background:
+        linear-gradient(90deg, rgba(9, 36, 27, .38), rgba(9, 36, 27, .12)),
+        url("images/christmas-tree.svg") center / cover no-repeat;
+}
+.target-postcard-preview::before {
+    position: absolute;
+    inset: 12px;
+    content: "";
+    border: 1px solid rgba(255,255,255,.65);
+    border-radius: 12px;
+    pointer-events: none;
+}
+.target-postcard-preview > * { position: relative; z-index: 1; }
+.target-postcard-preview .preview-kicker {
+    margin: 0;
+    color: #ffe8ad;
+    font-size: 12px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+.target-postcard-preview h2 {
+    max-width: 520px;
+    margin: 8px 0;
+    color: #fff8e9;
+    font-family: Georgia, serif;
+    font-size: clamp(30px, 4vw, 48px);
+    text-shadow: 0 3px 12px rgba(0,0,0,.7);
+}
+.target-postcard-preview .postcard-message {
+    max-width: 520px;
+    margin: 0;
+    padding: 14px 18px;
+    color: #fff;
+    font-size: 17px;
+    line-height: 1.65;
+    background: rgba(13, 37, 29, .55);
+    border-radius: 12px;
+    text-shadow: 0 2px 6px rgba(0,0,0,.55);
+}
+.target-postcard-preview .preview-signature {
+    margin: 0;
+    color: #ffe2a0;
+    font-weight: 700;
+}
+.target-postcard-preview.winter-theme {
+    background:
+        linear-gradient(90deg, rgba(12, 47, 68, .25), rgba(12, 47, 68, .08)),
+        url("images/christmas-tree.svg") center / cover no-repeat;
+}
+.target-postcard-preview.gold-theme {
+    background:
+        linear-gradient(90deg, rgba(51, 32, 7, .45), rgba(51, 32, 7, .15)),
+        url("images/holiday-set.jpg") center / cover no-repeat;
+}
+@media (max-width: 800px) {
+    .postcard-layout { grid-template-columns: 1fr; margin: 22px 14px; padding: 20px; }
+    .postcard-settings { border-right: 0; border-bottom: 1px solid #e5c98d; padding: 4px 0 22px; }
+    .target-postcard-preview { min-height: 330px; padding: 24px; }
+}
+@media (max-width: 600px) {
+    header { min-height: 360px; padding: 54px 16px 38px; }
+    .postcard-layout { gap: 22px; }
+}
+body.night-mode .postcard-layout { background: linear-gradient(135deg, #1d3035, #263b3b); }
+body.night-mode .postcard-settings h2,
+body.night-mode .postcard-result > h2,
+body.night-mode .postcard-settings label { color: #ffdf9a; }
+body.night-mode .postcard-settings { border-color: #806b43; }
